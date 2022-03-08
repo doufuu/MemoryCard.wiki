@@ -1,0 +1,1 @@
+* The game mechanics is really simple, all you need to do is click the circle "cards". Once you do, they will flip over and reveal the fruit, then you must find the other one among the rest. Else, the two cards you flip will flip back over. Once you match two of the same cards, they will then stay flipped until all the cards are matched up with their pairs.
